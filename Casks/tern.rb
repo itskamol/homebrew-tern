@@ -2,8 +2,8 @@
 # and writes the result to target/release/bundle/tern.rb. Copy that into the tap
 # (<owner>/homebrew-tern, Casks/tern.rb); then `brew install --cask <owner>/tern/tern`.
 cask "tern" do
-  version "0.6.0"
-  sha256 "243453b9af2fac721bdf66afcbee18aa30c76452ae033afdc48b41e1506847fc"
+  version "0.6.1"
+  sha256 "90eb6fa245f2d5c223b9bb20e0118a6034002e95ec8ed8212a623fed51fd8eff"
 
   url "https://github.com/itskamol/tern/releases/download/v#{version}/tern-#{version}-macos-arm64.zip"
   name "tern"
